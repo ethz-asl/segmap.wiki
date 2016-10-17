@@ -26,7 +26,7 @@ Resulting in:
 * **global** localization (loop-closure) in 3D point clouds
 * **real-time** performance
 * capability to be extended to **multi-robot** scenarios (coming soon) 
-* A **ROS compatible** code-base for mapping and localization
+* A **ROS compatible** code-base for mapping and localization using lidar point clouds
 
 ![system overview](https://github.com/ethz-asl/segmatch/wiki/images/segmatch_overview.png)
 
