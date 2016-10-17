@@ -23,7 +23,7 @@ To summarize, this _SegMatch_ repository offers the following capabilities:
 * robust segment **matching** with a random forest classifier
 
 Resulting in:
-* **global** localization (loop-closure) in 3D point clouds
+* **global** localization (loop-closure) in **3D** point clouds
 * **real-time** performance
 * A **ROS compatible** code-base for mapping and localization using lidar point clouds
 
