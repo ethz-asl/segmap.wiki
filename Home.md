@@ -32,7 +32,7 @@ Resulting in:
 
 The _SegMatch_ approach is illustrated in the above figure, and further demonstrated in the video below.
 
-[![segmatch video](https://github.com/ethz-asl/segmatch/wiki/images/segmatches.png)](https://www.youtube.com/watch?v=iddCgYbgpjE)
+[![segmatch video](https://github.com/ethz-asl/segmatch/wiki/images/video_teaser.png)](https://www.youtube.com/watch?v=iddCgYbgpjE)
 
 # Technical Description
 The following paragraphs will provide a few more details about the underlying algorithms used. A more complete description and evaluation of the approach can be found in [here](https://arxiv.org/pdf/1609.07720.pdf).
