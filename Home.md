@@ -25,7 +25,6 @@ To summarize, this _SegMatch_ repository offers the following capabilities:
 Resulting in:
 * **global** localization (loop-closure) in 3D point clouds
 * **real-time** performance
-* capability to be extended to **multi-robot** scenarios (coming soon) 
 * A **ROS compatible** code-base for mapping and localization using lidar point clouds
 
 ![system overview](https://github.com/ethz-asl/segmatch/wiki/images/segmatch_overview.png)
