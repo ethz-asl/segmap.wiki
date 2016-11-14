@@ -5,7 +5,7 @@ In this wiki page, we show how to apply the *SegMatch* algorithm on different da
 This demonstration shows how to reproduce the results of the first part of the [*SegMatch* video](https://www.youtube.com/watch?v=iddCgYbgpjE&t=1s). You first need to download the demonstrations files from the following [link](http://robotics.ethz.ch/segmatch/) and create and transfer these files to `segmatch/laser_mapper/demonstration_files/kitti`.
 
 You will need: 
-- `2011_10_03_drive_27.bag`: a bag file containing the raw KITTI data obtained [here](http://www.cvlibs.net/datasets/kitti/raw_data.php?type=residential).
+- `2011_10_03_drive_27.bag`: a ROS bag file created from the raw KITTI data obtained [here](http://www.cvlibs.net/datasets/kitti/raw_data.php?type=residential).
 - `drive27_target_map.pcd`: a point cloud to localize against.
 - `kitti_localization.rviz`: a simple rviz configuration to get you starting.
 - `random_forest_eigen_25trees.xml`: a random forest trained on separate data.
