@@ -1,5 +1,7 @@
 Welcome to the _SegMatch_ wiki! This is where you find information about _SegMatch_ and its codebase.
 
+To run the demonstrations, please consult the following [wiki page](https://github.com/ethz-asl/segmatch/wiki/Demonstrations).
+
 # Introduction
 _SegMatch_ is a technique for providing autonomous vehicles with the potential to recognize previously visited areas based on the extraction and matching of 3D segments from laser point clouds. Examples of segments can be seen in the image below.
 
@@ -50,3 +52,5 @@ In the case where a prior map is not provided, _SegMatch_ can also be used to id
 
 ![loop closure results](https://github.com/ethz-asl/segmatch/wiki/images/loop_closure.png)
 
+# Demonstrations
+To run the demonstrations, please consult the following [wiki page](https://github.com/ethz-asl/segmatch/wiki/Demonstrations).
