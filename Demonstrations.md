@@ -4,7 +4,7 @@ In this wiki page, we show how to apply the *SegMatch* algorithm on different da
 
 This demonstration shows how to reproduce the results of the first part of the [*SegMatch* video](https://www.youtube.com/watch?v=iddCgYbgpjE&t=1s). 
 
-You first need to create the following folders `segmatch/laser_mapper/demonstration_files/kitti` and download the demonstrations files from the following [link](http://robotics.ethz.ch/segmatch/) in the kitti folder.
+You first need to create the following folders `segmatch/laser_mapper/demonstration_files/kitti` and download the demonstrations files from the following [link](http://robotics.ethz.ch/segmatch/) in the `kitti` folder.
 
 You will need: 
 - `2011_10_03_drive_27.bag`: a ROS bag file created from the raw KITTI data obtained [here](http://www.cvlibs.net/datasets/kitti/raw_data.php?type=residential).
