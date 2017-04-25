@@ -1,7 +1,8 @@
 ## Coding style
  - We use the Google-C++ code style (https://google.github.io/styleguide/cppguide.html).
  - To install the Google-C++ style sheet in Eclipse, download the eclipse-cpp-google-style.xml file from the http://code.google.com/p/google-styleguide/ repository. In Eclipse, under Window/Preferences select C/C++/Code Style/Formatter. Import the settings file by selecting Import.
- - For naming the methods we use camelCase and not CamelCase. 
+ - For naming the methods we use camelCase and not CamelCase.
+ - Each line of text in the code should be at most 100 characters long. 
 
 ## Commenting style
  - Every comment MUST start with a capital letter and end with a dot.
