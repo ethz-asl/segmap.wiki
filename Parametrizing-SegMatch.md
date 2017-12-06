@@ -22,3 +22,7 @@ When using a random forest to refine the correspondence candidates (i.e. [enable
 In general, having more correspondence candidates increases the chances to localize in a map but increase the computing needed by the subsequent geometric verification step as it needs to be more conservative.
 
 ### Geometric verification
+
+The geometric verification step is driven by two parameters. First, the [resolution](https://github.com/ethz-asl/segmatch/blob/master/laser_mapper/launch/kitti/kitti_localization.yaml#L98) represents the maximum distance in meters for considering two correspondences (matches) as consistent. Then, we require a minimum number of these correspondences to be alltogether pair-wise consistent. This is represented by the minimum cluster size [minimum cluster size](https://github.com/ethz-asl/segmatch/blob/master/laser_mapper/launch/kitti/kitti_localization.yaml#L99). In order to reduce the potential occurrence of false localizations, one can either reduce the local map radius, reduce the maximum distance for consistency, or increase the minimum cluster size. In general, localizations based on higher number of consistent correspondences yield more accurate results. 
+
+This page will be updated as we add new features to the repository. More to come! :)
