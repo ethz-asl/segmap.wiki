@@ -1,5 +1,3 @@
-## How to train the data-driven models with the segmappy package.
-
 First make sure that the segmappy package is installed (See [Install SegmapPy python package](https://github.com/ethz-asl/segmap#optional-install-segmappy-python-package)).
 
 #### Train CNN model
