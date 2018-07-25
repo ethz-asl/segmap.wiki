@@ -1,17 +1,13 @@
-In this wiki page, we show how to apply the *SegMatch* algorithm on different datasets and for different applications. This page will be updated over time with new examples.
+In this wiki page, we show how to apply the *SegMap* algorithm on different datasets and for different applications. This page will be updated over time with new examples.
 
 # Localization in the KITTI dataset
 
-This demonstration shows how to reproduce the results of the first part of the [*SegMatch* video](https://www.youtube.com/watch?v=iddCgYbgpjE&t=1s). 
+This demonstration shows how to reproduce the results of the first part of the [*SegMap* video](https://www.youtube.com/watch?v=iddCgYbgpjE&t=1s). 
 
-For running the demonstration on the KITTI datasets you first need to create the following folders `segmatch/segmapper/demonstration_files/kitti` and download the files from the following [link](http://robotics.ethz.ch/~asl-datasets/segmap/) in the `kitti` folder.
+To download all necessary files, copy the contents of the [segmap_data](http://robotics.ethz.ch/~asl-datasets/segmap/segmap_data/) into ```~/.segmap/```.
 
-For this first demonstration will need: 
-- `2011_10_03_drive_27.bag`: a ROS bag file created from the raw KITTI data obtained [here](http://www.cvlibs.net/datasets/kitti/raw_data.php?type=residential).
-- `drive27_target_map.pcd`: a point cloud to localize against.
-- `kitti_localization.rviz`: a simple rviz configuration to get you starting.
+Once these file are copied (```~/.segmap/kitti``` should be a valid path), you can start the demonstration using:
 
-Once these file are copied in the appropriate folder, you can start the demonstration using:
 ```
 $ roslaunch segmapper kitti_localization.launch
 ```
@@ -26,15 +22,11 @@ Once segmentation of the target cloud is completed, you can return to the shell 
 
 In this image, the segments extracted from the source cloud are represented with random colors. The green lines indicate segments matches which passed the geometrical verification step. The vehicle trajectory is illustrated in orange and the red spheres indicate where segmentation occurred. 
 
-On some machines, the visualization of the point cloud might significantly affect performances. For optimal performances, you can try subscribing only to the segments centroid clouds eg.: `/segmatch/source_segments_centroids` and `/segmatch/target_segments_centroids`. Please note that, for this demonstration, the target point cloud and segment centroids are published only once. For you information, the input of the *SegMatch* algorithm is a local map created by the `laser_mapper` on a topic called `/segmapper/local_map`.
+On some machines, the visualization of the point cloud might significantly affect performances. For optimal performances, you can try subscribing only to the segments centroid clouds eg.: `/segmap/source_segments_centroids` and `/segmap/target_segments_centroids`. Please note that, for this demonstration, the target point cloud and segment centroids are published only once. For you information, the input of the *SegMap* algorithm is a local map created by the `laser_mapper` on a topic called `/segmapper/local_map`.
 
 # Closing loops in the KITTI dataset
 
-This demonstration shows how to reproduce the results of the second part of the [*SegMatch* video](https://www.youtube.com/watch?v=iddCgYbgpjE&t=1s). In this scenario, the target segment map is built online and the robot is able to find and close loops based on segment matching.
-
-For this second demonstration you will require: 
-- `2011_09_30_drive_18.bag`: a ROS bag file created from the raw KITTI data obtained [here](http://www.cvlibs.net/datasets/kitti/raw_data.php?type=residential).
-- `kitti_loop_closure.rviz`: a simple rviz configuration to get you starting.
+This demonstration shows how to reproduce the results of the second part of the [*SegMap* video](https://www.youtube.com/watch?v=iddCgYbgpjE&t=1s). In this scenario, the target segment map is built online and the robot is able to find and close loops based on segment matching.
 
 The demonstration can be launched using:
 ```
@@ -52,9 +44,8 @@ This final figure illustrates how the trajectory should look like once the bag h
 
 ![end](https://cloud.githubusercontent.com/assets/7094165/25806104/7402b546-3402-11e7-81bb-310b96685113.png)
 
-As mentioned above, the visualization of the point cloud might significantly affect performances. For optimal performances, you can try subscribing only to the segments centroid clouds eg.: `/segmatch/source_segments_centroids` and `/segmatch/target_segments_centroids`.
+As mentioned above, the visualization of the point cloud might significantly affect performances. For optimal performances, you can try subscribing only to the segments centroid clouds eg.: `/segmap/source_segments_centroids` and `/segmap/target_segments_centroids`.
 
 # Further demonstrations 
 
 More demonstrations to come :-)
-
