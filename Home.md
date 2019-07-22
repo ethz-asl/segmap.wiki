@@ -1,6 +1,6 @@
 Welcome to the _SegMap_ wiki! This is where you find information about _SegMap_ and its codebase.
 
-To run the demonstrations, please consult the following [wiki page](https://github.com/ethz-asl/blob/master/wiki/demonstrations.md).
+To run the demonstrations, please consult the following [wiki page](https://github.com/ethz-asl/segmap/wiki/Demonstrations).
 
 # Introduction
 _SegMap_ is a technique for providing autonomous vehicles with the potential to recognize previously visited areas based on the extraction and matching of 3D segments from laser point clouds. Examples of segments can be seen in the image below.
